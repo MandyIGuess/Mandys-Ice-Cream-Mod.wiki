@@ -6,7 +6,7 @@ I plan to overhaul the mod one day into VICM-M2 which will be more based around 
 
 This is an update released in early May that fixes a bug with a texture. (This slot will be removed soon)
 
-**ETA:** May 2021
+**ETA:** Released
 
 ## v1.3.x
 
